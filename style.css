@@ -185,6 +185,17 @@ fieldset { padding: 0; border: 0; min-width: 0; }
 .vr-about__main img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; }
 .vr-about__detail { position: absolute; right: 0; bottom: 0; width: 46%; border-radius: 50%; overflow: hidden; border: 10px solid var(--vr-cream); box-shadow: var(--vr-shadow); }
 .vr-about__detail img { width: 100%; aspect-ratio: 1; object-fit: cover; }
+.vr-about__detail--portrait { overflow: visible; border-radius: 0; border: 0; box-shadow: none; }
+.vr-about__detail--portrait img { border-radius: 50%; border: 10px solid var(--vr-cream); box-shadow: var(--vr-shadow); }
+.vr-about__detail--portrait figcaption {
+  position: absolute; left: 50%; bottom: -6px; transform: translateX(-50%);
+  padding: 4px 16px; border-radius: 999px; background: var(--vr-choc); color: var(--vr-cream);
+  font-family: var(--vr-serif); font-style: italic; font-size: 0.95rem; white-space: nowrap;
+}
+.vr-avatar { width: 40px; height: 40px; border-radius: 50%; object-fit: cover; border: 2px solid var(--vr-white); flex: none; }
+.vr-avatar--lg { width: 56px; height: 56px; border-color: var(--vr-rose); }
+.vr-about__quote cite { display: flex !important; align-items: center; gap: 12px; }
+.vr-cta__signed { display: flex; align-items: center; justify-content: center; gap: 16px; text-align: left; }
 .vr-about__text > p:not(.vr-eyebrow) { margin-top: 26px; color: var(--vr-muted); font-size: 1.1rem; }
 .vr-about__quote { margin: 38px 0 36px; padding: 28px 30px; border-radius: var(--vr-radius); background: var(--vr-blush); position: relative; }
 .vr-about__quote::before { content: ""; position: absolute; left: 0; top: 24px; bottom: 24px; width: 3px; border-radius: 3px; background: var(--vr-rose-deep); }

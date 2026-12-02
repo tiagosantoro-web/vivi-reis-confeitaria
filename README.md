@@ -48,7 +48,13 @@ Página única para a Vivi Reis Confeitaria (Rua Santa Cruz, 62, Centro, Santana
 
 ## Fotos
 
-Todas as fotos são **ilustrativas** (Unsplash, licença livre), e o site avisa isso.
+**Foto real:** o retrato da Vivi Reis (`assets/img/vivi-reis.webp` e `-240`), recortado de `_fontes/vivi-reis-retrato.png`. Ele aparece em três lugares:
+
+- no círculo da seção Sobre, com a etiqueta "Vivi Reis";
+- como avatar na assinatura da citação;
+- ao lado do texto da chamada final.
+
+As demais fotos são **ilustrativas** (Unsplash, licença livre), e o site avisa isso.
 
 Para usar as fotos reais do Instagram:
 
